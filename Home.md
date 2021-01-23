@@ -1,6 +1,7 @@
+1
 n = [int(x) for x in input().split()] # преобразуем числа в списке
 
-
+2
 def is_valid_password(password): # функция
     s = password.split(':')
     if len(s) == 3 \ # проверка длины списка
@@ -10,3 +11,6 @@ def is_valid_password(password): # функция
         return True
     else:
         return False
+
+3
+return bool(count == 0) # смена типа на буллет
